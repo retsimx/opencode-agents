@@ -112,13 +112,9 @@ Closes #456
 Refs #123, #789
 ```
 
-### Co-Authors
-```
-feat(ui): redesign dashboard
+### Attribution trailers
 
-Co-Authored-By: Jane Doe <jane@example.com>
-Co-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>
-```
+Do not add co-author attribution trailers to commits. The commit author line is sufficient; never invent co-author entries.
 
 ## Branch Naming Convention
 

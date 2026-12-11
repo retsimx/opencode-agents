@@ -138,6 +138,7 @@ EOF
 3. Stage only explicit files; never use broad staging unless the user explicitly approves it.
 4. Do not rewrite shared history without maintainer approval.
 5. Never stage or commit likely-secret material.
+6. Never add attribution trailers (invented co-author lines) to commit messages; the author line is sufficient.
 
 ### Configuration
 
